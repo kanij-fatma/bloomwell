@@ -1,0 +1,616 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+    --cream: #FAF6EF;
+    --ivory: #FFFCF7;
+    --beige: #EDE1D2;
+    --brown: #695344;
+    --dark-brown: #49382F;
+    --pink: #F3E4E2;
+    --soft-pink: #F7ECEA;
+    --body-text: #81746B;
+    --border: #E8DDD1;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark-brown);
+    font-family: 'DM Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+p {
+    color: var(--body-text);
+    line-height: 1.8;
+}
+
+/* WELCOME PAGE */
+
+.welcome-header {
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.home-button,
+.home-page-button,
+.back-button {
+    display: inline-block;
+    padding: 11px 22px;
+    background: var(--beige);
+    color: var(--brown);
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.home-button:hover,
+.home-page-button:hover,
+.back-button:hover {
+    background: var(--brown);
+    color: var(--white);
+}
+
+.welcome-page {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    background: var(--cream);
+}
+
+.welcome-content {
+    max-width: 750px;
+}
+
+.welcome-label {
+    display: inline-block;
+    color: #A17B68;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.welcome-content h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.15;
+    color: var(--dark-brown);
+    margin-bottom: 22px;
+}
+
+.welcome-description {
+    max-width: 550px;
+    font-size: 15px;
+    margin-bottom: 32px;
+}
+
+.get-started-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: var(--brown);
+    color: var(--white);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.get-started-btn:hover {
+    background: var(--dark-brown);
+    transform: translateY(-3px);
+}
+
+/* HOME PAGE */
+
+.dashboard {
+    max-width: 1250px;
+    margin: auto;
+    padding: 35px 6% 50px;
+}
+
+.home-page-button {
+    margin-bottom: 35px;
+}
+
+.dashboard-heading {
+    padding: 35px 0 45px;
+}
+
+.dashboard-heading h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    margin-bottom: 15px;
+}
+
+.dashboard-heading p {
+    font-size: 14px;
+}
+
+.explore-section > h2 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.explore-description {
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.wellness-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.wellness-card {
+    display: block;
+    min-height: 225px;
+    padding: 30px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    transition: .3s ease;
+}
+
+.wellness-card:nth-child(2),
+.wellness-card:nth-child(5) {
+    background: #F7F0E8;
+}
+
+.wellness-card:nth-child(3),
+.wellness-card:nth-child(7) {
+    background: var(--soft-pink);
+}
+
+.wellness-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #69534412;
+}
+
+.card-icon {
+    display: block;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.card-number {
+    display: block;
+    color: #A17B68;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.wellness-card h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.wellness-card p {
+    font-size: 12px;
+}
+
+.home-footer {
+    text-align: center;
+    padding: 45px 10px 15px;
+    color: var(--body-text);
+    font-size: 12px;
+}
+
+/* ALL INNER PAGES */
+
+.content-page {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 6% 65px;
+}
+
+.back-button {
+    margin-bottom: 35px;
+}
+
+.page-heading {
+    padding: 30px 0 45px;
+}
+
+.page-heading h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    margin-bottom: 15px;
+}
+
+.page-heading p {
+    font-size: 14px;
+}
+
+/* RECIPES */
+
+.recipe-section {
+    margin-bottom: 45px;
+}
+
+.recipe-section > h2 {
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.recipe-card {
+    padding: 27px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.recipe-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.recipe-card > p {
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.recipe-card details {
+    padding: 13px 0;
+    border-top: 1px solid var(--border);
+    color: var(--brown);
+    font-size: 13px;
+}
+
+.recipe-card summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.recipe-card details p,
+.recipe-card details ul {
+    margin-top: 12px;
+    padding-left: 20px;
+    color: var(--body-text);
+    line-height: 1.9;
+}
+
+/* YOGA */
+
+.yoga-grid,
+.habits-grid,
+.tips-grid,
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.yoga-card,
+.habit-card,
+.tip-card,
+.selfcare-card,
+.about-card {
+    padding: 28px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.yoga-card-art {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.yoga-card h2,
+.habit-card h2,
+.tip-card h2,
+.selfcare-card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.yoga-card p,
+.habit-card p,
+.tip-card p,
+.selfcare-card p,
+.about-card p {
+    font-size: 13px;
+}
+
+.yoga-reminder,
+.selfcare-quote,
+.about-quote {
+    margin-top: 35px;
+    padding: 30px;
+    background: var(--soft-pink);
+    border-radius: 14px;
+}
+
+.yoga-reminder h2,
+.selfcare-quote h2,
+.about-quote h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+/* HEALTHY HABITS AND WELLNESS TIPS */
+
+.habit-card > span,
+.tip-card > span,
+.selfcare-card > span,
+.about-card > span {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+/* ABOUT US */
+
+.about-section {
+    padding: 30px;
+    margin-bottom: 22px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.about-section > h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.about-section > p {
+    font-size: 14px;
+}
+
+.about-section .content-grid {
+    margin-top: 22px;
+}
+
+.about-card h3 {
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.about-quote {
+    text-align: center;
+}
+
+/* REVIEWS */
+
+.review-form-section {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 10px 25px #6953440A;
+}
+
+.review-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.review-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.review-heading p {
+    font-size: 13px;
+}
+
+.review-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.review-form label {
+    margin: 16px 0 9px;
+    color: var(--brown);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    padding: 14px;
+    background: #FFFCF9;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: var(--dark-brown);
+}
+
+.review-form input:focus,
+.review-form select:focus,
+.review-form textarea:focus {
+    border-color: #B98282;
+}
+
+.review-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.review-submit {
+    margin-top: 25px;
+    padding: 15px;
+    background: var(--brown);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.review-submit:hover {
+    background: var(--dark-brown);
+}
+
+.review-bottom {
+    max-width: 700px;
+    margin: 35px auto 0;
+    padding: 30px;
+    text-align: center;
+    background: var(--soft-pink);
+    border-radius: 14px;
+}
+
+.review-bottom h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.review-bottom p {
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .welcome-page {
+        min-height: 80vh;
+        padding: 65px 7%;
+    }
+
+    .welcome-header {
+        padding: 20px 7%;
+    }
+
+    .dashboard {
+        padding: 25px 5%;
+    }
+
+    .dashboard-heading {
+        padding: 30px 0;
+    }
+
+    .wellness-grid,
+    .recipe-grid,
+    .yoga-grid,
+    .habits-grid,
+    .tips-grid,
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wellness-card {
+        min-height: 190px;
+        padding: 25px;
+    }
+
+    .content-page {
+        padding: 25px 5% 45px;
+    }
+
+    .page-heading {
+        padding: 20px 0 30px;
+    }
+
+    .review-form-section {
+        padding: 25px 18px;
+    }
+
+    .about-section {
+        padding: 23px;
+    }
+}
+
+@media (min-width: 1000px) {
+    .wellness-grid {
+        gap: 25px;
+    }
+
+    .dashboard {
+        padding-top: 40px;
+    }
+}
+
+.welcome-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+}
+
+.welcome-content {
+    flex: 1;
+}
+
+.welcome-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.welcome-image img {
+    width: 100%;
+    max-width: 380px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+@media (max-width: 700px) {
+    .welcome-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .welcome-image img {
+        max-width: 100%;
+        height: 260px;
+    }
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.yoga-card img {
+    width: 180px;
+    height: 140px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    display: block;
+    margin:0 0 15px 0;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews | BloomWell</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="content-page reviews-page">
+    <a href="home.html" class="back-button">← Back to Home</a>
+
+    <header class="page-heading">
+        <span class="welcome-label">YOUR VOICE MATTERS</span>
+        <h1>We'd Love to Hear You!</h1>
+        <p>Your feedback helps us make BloomWell better.</p>
+    </header>
+
+    <section class="review-form-section">
+        <div class="review-heading">
+            <h2>Write a Review</h2>
+            <p>Share your experience with us.</p>
+        </div>
+
+        <form class="review-form" action="#" method="post">
+            <label for="review-name">Your Name</label>
+            <input type="text" id="review-name" name="name"
+                   placeholder="Enter your name" required>
+
+            <label for="review-email">Email Address</label>
+            <input type="email" id="review-email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="review-rating">Your Rating</label>
+            <select id="review-rating" name="rating" required>
+                <option value="">Choose your rating</option>
+                <option value="5">★★★★★ - Excellent</option>
+                <option value="4">★★★★ - Very Good</option>
+                <option value="3">★★★ - Good</option>
+                <option value="2">★★ - Fair</option>
+                <option value="1">★ - Needs Improvement</option>
+            </select>
+
+            <label for="review-message">Your Review</label>
+            <textarea id="review-message" name="message"
+                      rows="6" placeholder="Write your experience here..."
+                      required></textarea>
+
+            <button type="submit" class="review-submit">Submit Review</button>
+        </form>
+    </section>
+
+    <section class="review-bottom">
+        <h2>Thank You for Being Here!</h2>
+        <p>Every little feedback helps us grow. Thank you for being a part of BloomWell.</p>
+    </section>
+</main>
+</body>
+</html>
